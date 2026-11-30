@@ -1,0 +1,2 @@
+all_orders,delivered_orders,other_not_delivered_statuses,canceled_orders,unavailable_orders,failed_orders,failed_rate_pct,failed_orders_with_item_value,failed_orders_with_no_item_value,recorded_failed_merchandise_value_brl
+99441,96478,1729,625,609,1234,1.240937,467,767,97242.960000

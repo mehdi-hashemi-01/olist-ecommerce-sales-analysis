@@ -1,0 +1,5 @@
+freight_band,reviewed_orders,mean_review_score,negative_reviews,median_delivery_days,negative_review_rate_pct
+0–10%,18012,4.207417,2221,9.156140,12.330668
+10–20%,35048,4.166572,4354,9.915689,12.422963
+20–30%,23072,4.137396,3046,10.717448,13.202150
+Over 30%,19700,4.111523,2652,11.435810,13.461929

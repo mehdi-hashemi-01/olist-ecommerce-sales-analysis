@@ -1,0 +1,4 @@
+stage,missing_intervals,negative_intervals,valid_intervals
+approval_days,14,0,96464
+processing_days,16,1350,95112
+transit_days,9,23,96446

@@ -1,0 +1,5 @@
+delivery_outcome,reviewed_orders,mean_review_score,negative_reviews,median_delivery_days,negative_review_rate_pct
+Early,88163,4.294114,8130,9.716343,9.221556
+Late,6381,2.270491,3983,31.175856,62.419683
+On promised day,1280,4.033594,159,20.380000,12.421875
+Unknown,8,4.500000,1,,12.500000

@@ -1,0 +1,9 @@
+order_status,orders,orders_with_item_value,recorded_merchandise_value_brl,share_pct
+delivered,96478,96478,13221498.110000,97.020344
+shipped,1107,1106,150727.440000,1.113223
+canceled,625,461,95235.270000,0.628513
+unavailable,609,6,2007.690000,0.612423
+invoiced,314,312,61526.370000,0.315765
+processing,301,301,60439.220000,0.302692
+created,5,0,,0.005028
+approved,2,2,209.600000,0.002011

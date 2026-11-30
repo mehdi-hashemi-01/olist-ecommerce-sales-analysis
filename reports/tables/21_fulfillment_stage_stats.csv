@@ -1,0 +1,4 @@
+stage,complete_orders,median_days,mean_days,p90_days
+approval_days,95082,0.014074,0.402104,1.389316
+processing_days,95082,1.848814,2.851748,6.019384
+transit_days,95082,7.110324,9.364111,18.946638

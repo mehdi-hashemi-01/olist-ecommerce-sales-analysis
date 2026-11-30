@@ -1,0 +1,5 @@
+reconciliation,orders,expected_brl,paid_brl,order_share_pct
+Missing payment record,1,143.460000,,0.001037
+Paid amount above expected,244,31023.120000,34054.020000,0.252907
+Paid amount below expected,31,5994.770000,5795.850000,0.032132
+Within tolerance,96202,15382612.400000,15382611.900000,99.713924

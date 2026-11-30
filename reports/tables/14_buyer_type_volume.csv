@@ -1,0 +1,5 @@
+purchase_month,buyer_type,orders,unique_buyers,sales_brl
+2017-10,First-observed purchase month,4384,4328,636772.380000
+2017-10,Returning buyer from earlier month,94,89,11475.270000
+2017-11,First-observed purchase month,7160,7060,972614.060000
+2017-11,Returning buyer from earlier month,129,123,15151.310000
